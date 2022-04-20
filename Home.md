@@ -16,7 +16,7 @@ Pls add all info about ideas, implementation, design and guide to play here.
 
 The hero will attack first, causing `hero.attack - enemy.defense` amount of damage, the enemy attack back causing `enemy.attack - hero.defense`. They take turns to attack until enemy’s hp decrease to 0, indicating hero wins, otherwise if hero have hp of 0, **GAME OVER**
 
-### Level Logic and Design (ask yichao for detail)
+# Level Logic and Design (ask yichao for detail)
 - Level 1: The order of opening the doors is vital => collect three red keys => open two red doors in the middle => open the right-top red door (do not open the red door below) => collect blue key => open blue door => collect 4th red key => open the red door that is left => collect yellow key => open yellow door => go to next level
 
 - Level 2: Key amount is limited, so you have to make choice 
